@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💘 Important Question 💘</title>
+<style>
+body {
+    font-family: -apple-system, BlinkMacSystemFont;
+    text-align: center;
+    background: #ffe6f0;
+    padding: 40px;
+}
+button {
+    font-size: 20px;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+}
+#yes {
+    background-color: #ff4d88;
+    color: white;
+}
+#no {
+    background-color: #ddd;
+}
+</style>
+</head>
+<body>
+
+<h2 id="text">Will you be my Valentine? 💝</h2>
+
+<button id="yes" onclick="yesClicked()">Yes 💕</button>
+<button id="no" onclick="noClicked()">No 😐</button>
+
+<script>
+let noCount = 0;
+const messages = [
+    "Bleee",
+    "🥺",
+    "NOOOOOOO",
+    "Yes button is not here",
+    "Hell no"
+];
+
+function yesClicked() {
+    document.getElementById("text").innerText =
+        "YAY!!! 💖🥹\nBest Valentine EVER!";
+}
+
+function noClicked() {
+    document.getElementById("text").innerText =
+        messages[Math.min(noCount, messages.length - 1)];
+    noCount++;
+}
+</script>
+
+</body>
+</html>
